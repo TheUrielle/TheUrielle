@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hello World! I'm Olivia 👋
 
-<!--
-**TheUrielle/TheUrielle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring trans IT specialist, hardware enthusiast, and student from Poland, currently charting my path in the software and computer engineering worlds. 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 My Goals
+
+*   **Now:** Teaching myself **C++** and laying down solid programming foundations.
+*   **On the Side:** Building indie games (currently cooking up a wild project idea 🫪).
+*   **Long-term:** Moving abroad to pursue a degree in **Computer Science**, **Electrical Engineering**, or **Science Engineering**.
+
+---
+
+### 🧪 My Interests
+
+*   **The Tech:** IT, Computer Engineering, & Networking
+*   **The Science:** Physics & Astrophysics
+*   **The Fun:** Video games & Cycling 🚲
+*   **Hands-on:** Electronics! I love rolling up my sleeves and working directly with hardware and circuitry ⚡
+
+---
+
+### 😎 Fun Facts
+
+*   ☕ Powered almost entirely by caffeine.
+*   🐈 🐕 Neutral ground: I love both cats and dogs equally.
+*   🌍 Trilingual: Native Polish, plus self-taught English and German.
+
+---
+
+### ☎️ Let's Connect!
+
+If you want to talk physics, game dev, or discuss microcontrollers and circuitry, hit me up:
+
+*   ✉️ **Email:** [olivia.k@tutamail.com](mailto:olivia.k@tutamail.com)
+*   🎮 **Discord:** `theurielle`
