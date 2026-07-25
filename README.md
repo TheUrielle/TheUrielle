@@ -8,7 +8,7 @@ I am an aspiring trans IT specialist, hardware enthusiast, and student from Pola
 
 *   **Now:** Teaching myself **C++** and laying down solid programming foundations.
 *   **On the Side:** Building indie games (currently cooking up a wild project idea 🫪).
-*   **Long-term:** Moving abroad to pursue a degree in **Computer Science**, **Electrical Engineering**, or **Science Engineering**.
+*   **Long-term:** Moving abroad to pursue a degree in either **Computer Science**, **Electrical Engineering**, or **Science Engineering**.
 
 ---
 
